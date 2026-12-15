@@ -1,0 +1,23 @@
+{
+  "name": "vibe-video-watchability",
+  "owner": { "name": "废纸收藏家 (XIANYU-HW)" },
+  "metadata": {
+    "description": "提升 AI 生成视频观感的一组技能",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "vibe-video-watchability",
+      "description": "提升 AI 生成视频的观感：评分分级、信息密度判定、画面视觉集中、文稿逻辑和主语审查。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/vibe-video-watchability",
+        "./skills/video-scoring",
+        "./skills/video-info-density",
+        "./skills/video-visual-focus",
+        "./skills/video-script-logic"
+      ]
+    }
+  ]
+}
